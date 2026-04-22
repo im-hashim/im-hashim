@@ -1,6 +1,6 @@
 ### Hey, I'm Hashim 👋
 
-**Tech Lead – Active Safety Systems | Self-Driving Simulation Infrastructure | End-to-End Development & Automation 🫰**
+**Passionate about – Active Safety Systems | Self-Driving Simulation Infrastructure | End-to-End Development & Automation 🫰**
 
 <p align="center">
   <a href="https://linkedin.com/in/hashimabdul" target="_blank">
@@ -8,13 +8,10 @@
   </a>
 </p>
 
-### About
-- Building simulation infrastructure for ADAS/AD platforms.
-- Focused on SAE Level‑4 readiness, large‑scale automation, and end‑to‑end V‑cycle workflows.
-- Enjoy working across C++, ROS, IPG CarMaker, CARLA, VTD, and cloud/automation tools to make complex systems testable.
-
 ### Work
-- Sr. Simulation Technical Lead – Visteon Corporation
+Sr. Simulation Technical Lead – Visteon Corporation
+  - Building simulation infrastructure for ADAS/AD platforms.
+  - Ensuring SAE Level‑4 readiness, large‑scale automation, and end‑to‑end V‑cycle workflows with cloud/automation tools to make complex systems verifiable.
 <p align="center">
   <a href="https://www.ros.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/openrobotics/artwork/7d0d9af3792c5ea6ea2677ebfd449e067f020dca/orgunits/ros.svg" alt="ROS" width="40" height="40"/>
@@ -25,17 +22,11 @@
   <a href="https://www.cplusplus.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
   </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
 </p>
 
 ### Volunteering & Community
-- Mentor for University of Michigan
-- IEEE
-
-### Publications
-- **ROM based Carry Look Ahead Adder for Low Power VLSI Circuits** – ISBN 978-93-5258-110-8 pp. 470-475 ICPET-2016
+- Mentor at University of Michigan
+- IEEE - R4 Student Activities
 
 ### Photography
 <p align="left">
