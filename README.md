@@ -11,7 +11,7 @@
 ### Work
 Sr. Simulation Technical Lead – Visteon Corporation
   - Building simulation infrastructure for ADAS/AD platforms.
-  - Ensuring SAE Level‑4 readiness, large‑scale automation, and end‑to‑end V‑cycle workflows with cloud/automation tools to make complex systems verifiable.
+  - Ensuring SAE Level‑5 readiness, large‑scale automation for the right needs, and end‑to‑end workflows with cloud/automation tools to make complex systems verifiable for the right energy cost.
 <p align="center">
   <a href="https://www.ros.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/openrobotics/artwork/7d0d9af3792c5ea6ea2677ebfd449e067f020dca/orgunits/ros.svg" alt="ROS" width="40" height="40"/>
